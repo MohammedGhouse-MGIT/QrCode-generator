@@ -28,6 +28,11 @@ Paste a website, jot down a message, or enter any text. QR Studio refreshes the 
 - **Local and private** — generation happens on your computer; content is never uploaded.
 - **No API keys or account** — install the dependencies and go.
 
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSOvKPG92gEOzGn5E_piUhzItYXc4WCZE1wyiu8JMgbVw&s=10"
+     alt="Image"
+     width="400">
+
+
 ## Quick start
 
 ### 1. Get the code
